@@ -283,14 +283,14 @@
     "ano": 2026,
     "grupo": "Até 250 mil hab.",
     "y1": 0,
-    "y2": 311,
-    "total": 403
+    "y2": 312,
+    "total": 404
   },
   {
     "ano": 2026,
     "grupo": "Acima de 250 mil hab.",
-    "y1": 311,
-    "y2": 403,
-    "total": 403
+    "y1": 312,
+    "y2": 404,
+    "total": 404
   }
 ]
